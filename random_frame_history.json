@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T12:08:27.956513+00:00",
+  "updated_at": "2026-11-29T12:38:28.360475+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S01E07_Noah's Nightclub; Felix's Gold Score; Forever Rafter.mp4-NTSC.mp4::31277",
-      "season": 1,
-      "episode": 7,
-      "filename": "The Twisted Tales of Felix the Cat_S01E07_Noah's Nightclub; Felix's Gold Score; Forever Rafter.mp4-NTSC.mp4",
-      "frame_index": 31277,
-      "posted_at": "2026-11-24T07:38:23.111591+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S01E03_Step Right Up; Now Playing_ Felix; Jailhouse Shock.mp4-NTSC.mp4::29338",
       "season": 1,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S01E09_Felix in Nightdrop Land; Shocking Story.mp4-NTSC.mp4",
       "frame_index": 26837,
       "posted_at": "2026-11-29T12:08:27.956499+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S02E05_Black Magic Bag; The Maltese Milkshake; Attack of the Robot Rat.mp4-NTSC.mp4::4604",
+      "season": 2,
+      "episode": 5,
+      "filename": "The Twisted Tales of Felix the Cat_S02E05_Black Magic Bag; The Maltese Milkshake; Attack of the Robot Rat.mp4-NTSC.mp4",
+      "frame_index": 4604,
+      "posted_at": "2026-11-29T12:38:28.360462+00:00"
     }
   ]
 }
