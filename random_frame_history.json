@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T10:38:25.876595+00:00",
+  "updated_at": "2026-12-02T11:08:30.159093+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S02E03_The Punderground; Nightmare on Oak Street; Star Trash.mp4-NTSC.mp4::1675",
-      "season": 2,
-      "episode": 3,
-      "filename": "The Twisted Tales of Felix the Cat_S02E03_The Punderground; Nightmare on Oak Street; Star Trash.mp4-NTSC.mp4",
-      "frame_index": 1675,
-      "posted_at": "2026-11-27T05:38:24.287633+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S01E06_Order of the Black Cats; Felix in Calamityland; Felix Breaks the Bank.mp4-NTSC.mp4::1081",
       "season": 1,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S02E08_Comicalamities; Superfelix; Dueling Whiskers.mp4-NTSC.mp4",
       "frame_index": 1346,
       "posted_at": "2026-12-02T10:38:25.876570+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S01E13_Wet Paint; News Blues; Copycat.mp4-NTSC.mp4::21310",
+      "season": 1,
+      "episode": 13,
+      "filename": "The Twisted Tales of Felix the Cat_S01E13_Wet Paint; News Blues; Copycat.mp4-NTSC.mp4",
+      "frame_index": 21310,
+      "posted_at": "2026-12-02T11:08:30.159072+00:00"
     }
   ]
 }
