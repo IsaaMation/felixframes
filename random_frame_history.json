@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T21:08:25.358608+00:00",
+  "updated_at": "2026-12-06T21:38:21.825551+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S01E01_Space Time Twister; Guardian Idiot; Don't String Me Along.mp4-NTSC.mp4::4027",
-      "season": 1,
-      "episode": 1,
-      "filename": "The Twisted Tales of Felix the Cat_S01E01_Space Time Twister; Guardian Idiot; Don't String Me Along.mp4-NTSC.mp4",
-      "frame_index": 4027,
-      "posted_at": "2026-12-01T15:38:33.025550+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S01E03_Step Right Up; Now Playing_ Felix; Jailhouse Shock.mp4-NTSC.mp4::11369",
       "season": 1,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S01E06_Order of the Black Cats; Felix in Calamityland; Felix Breaks the Bank.mp4-NTSC.mp4",
       "frame_index": 15280,
       "posted_at": "2026-12-06T21:08:25.358593+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S01E13_Wet Paint; News Blues; Copycat.mp4-NTSC.mp4::27378",
+      "season": 1,
+      "episode": 13,
+      "filename": "The Twisted Tales of Felix the Cat_S01E13_Wet Paint; News Blues; Copycat.mp4-NTSC.mp4",
+      "frame_index": 27378,
+      "posted_at": "2026-12-06T21:38:21.825536+00:00"
     }
   ]
 }
