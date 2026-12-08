@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T08:08:25.146388+00:00",
+  "updated_at": "2026-12-08T08:38:24.155155+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S02E08_Comicalamities; Superfelix; Dueling Whiskers.mp4-NTSC.mp4::12670",
-      "season": 2,
-      "episode": 8,
-      "filename": "The Twisted Tales of Felix the Cat_S02E08_Comicalamities; Superfelix; Dueling Whiskers.mp4-NTSC.mp4",
-      "frame_index": 12670,
-      "posted_at": "2026-12-03T02:38:31.670041+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S01E07_Noah's Nightclub; Felix's Gold Score; Forever Rafter.mp4-NTSC.mp4::31537",
       "season": 1,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S02E08_Comicalamities; Superfelix; Dueling Whiskers.mp4-NTSC.mp4",
       "frame_index": 1349,
       "posted_at": "2026-12-08T08:08:25.146376+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S01E03_Step Right Up; Now Playing_ Felix; Jailhouse Shock.mp4-NTSC.mp4::25596",
+      "season": 1,
+      "episode": 3,
+      "filename": "The Twisted Tales of Felix the Cat_S01E03_Step Right Up; Now Playing_ Felix; Jailhouse Shock.mp4-NTSC.mp4",
+      "frame_index": 25596,
+      "posted_at": "2026-12-08T08:38:24.155140+00:00"
     }
   ]
 }
