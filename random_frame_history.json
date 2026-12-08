@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T11:38:27.265783+00:00",
+  "updated_at": "2026-12-08T12:08:29.378038+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S01E03_Step Right Up; Now Playing_ Felix; Jailhouse Shock.mp4-NTSC.mp4::272",
-      "season": 1,
-      "episode": 3,
-      "filename": "The Twisted Tales of Felix the Cat_S01E03_Step Right Up; Now Playing_ Felix; Jailhouse Shock.mp4-NTSC.mp4",
-      "frame_index": 272,
-      "posted_at": "2026-12-03T06:08:27.091856+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S01E08_The Earth Heist; Attack of the Tacky.mp4-NTSC.mp4::19029",
       "season": 1,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S02E01_Surreal Estate; Phony Phelix; Five Minute Meatball.mp4-NTSC.mp4",
       "frame_index": 102,
       "posted_at": "2026-12-08T11:38:27.265771+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S02E08_Comicalamities; Superfelix; Dueling Whiskers.mp4-NTSC.mp4::9589",
+      "season": 2,
+      "episode": 8,
+      "filename": "The Twisted Tales of Felix the Cat_S02E08_Comicalamities; Superfelix; Dueling Whiskers.mp4-NTSC.mp4",
+      "frame_index": 9589,
+      "posted_at": "2026-12-08T12:08:29.378026+00:00"
     }
   ]
 }
