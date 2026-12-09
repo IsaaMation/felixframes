@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T09:08:25.210115+00:00",
+  "updated_at": "2026-12-09T09:38:31.716591+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S01E08_The Earth Heist; Attack of the Tacky.mp4-NTSC.mp4::25261",
-      "season": 1,
-      "episode": 8,
-      "filename": "The Twisted Tales of Felix the Cat_S01E08_The Earth Heist; Attack of the Tacky.mp4-NTSC.mp4",
-      "frame_index": 25261,
-      "posted_at": "2026-12-04T03:38:28.197949+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S01E11_Shell Shock; The Big Hunt.mp4-NTSC.mp4::3985",
       "season": 1,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S01E05_Middle Aged Felix; Felix in Psychadelicland.mp4-NTSC.mp4",
       "frame_index": 1298,
       "posted_at": "2026-12-09T09:08:25.210099+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S01E01_Space Time Twister; Guardian Idiot; Don't String Me Along.mp4-NTSC.mp4::1751",
+      "season": 1,
+      "episode": 1,
+      "filename": "The Twisted Tales of Felix the Cat_S01E01_Space Time Twister; Guardian Idiot; Don't String Me Along.mp4-NTSC.mp4",
+      "frame_index": 1751,
+      "posted_at": "2026-12-09T09:38:31.716575+00:00"
     }
   ]
 }
