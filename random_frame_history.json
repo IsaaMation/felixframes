@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T15:38:30.831369+00:00",
+  "updated_at": "2026-12-10T16:08:27.431785+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S02E02_Bet a Billion Bill; Background Details; Viva Lost Wages.mp4-NTSC.mp4::10150",
-      "season": 2,
-      "episode": 2,
-      "filename": "The Twisted Tales of Felix the Cat_S02E02_Bet a Billion Bill; Background Details; Viva Lost Wages.mp4-NTSC.mp4",
-      "frame_index": 10150,
-      "posted_at": "2026-12-05T11:08:23.326722+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S01E11_Shell Shock; The Big Hunt.mp4-NTSC.mp4::25025",
       "season": 1,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S02E01_Surreal Estate; Phony Phelix; Five Minute Meatball.mp4-NTSC.mp4",
       "frame_index": 28809,
       "posted_at": "2026-12-10T15:38:30.831356+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S02E03_The Punderground; Nightmare on Oak Street; Star Trash.mp4-NTSC.mp4::2552",
+      "season": 2,
+      "episode": 3,
+      "filename": "The Twisted Tales of Felix the Cat_S02E03_The Punderground; Nightmare on Oak Street; Star Trash.mp4-NTSC.mp4",
+      "frame_index": 2552,
+      "posted_at": "2026-12-10T16:08:27.431773+00:00"
     }
   ]
 }
