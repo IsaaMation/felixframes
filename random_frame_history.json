@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T14:38:26.943470+00:00",
+  "updated_at": "2026-12-10T15:08:30.310079+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S02E06_The Extraterrestrial Robot; Battle of the Superbrains; Full Screen.mp4-NTSC.mp4::30164",
-      "season": 2,
-      "episode": 6,
-      "filename": "The Twisted Tales of Felix the Cat_S02E06_The Extraterrestrial Robot; Battle of the Superbrains; Full Screen.mp4-NTSC.mp4",
-      "frame_index": 30164,
-      "posted_at": "2026-12-05T10:08:32.065607+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S02E05_Black Magic Bag; The Maltese Milkshake; Attack of the Robot Rat.mp4-NTSC.mp4::19124",
       "season": 2,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S02E07_The Golden Whatnot; The Mountain of Evil; Auto Biography.mp4-NTSC.mp4",
       "frame_index": 11916,
       "posted_at": "2026-12-10T14:38:26.943459+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S01E03_Step Right Up; Now Playing_ Felix; Jailhouse Shock.mp4-NTSC.mp4::7985",
+      "season": 1,
+      "episode": 3,
+      "filename": "The Twisted Tales of Felix the Cat_S01E03_Step Right Up; Now Playing_ Felix; Jailhouse Shock.mp4-NTSC.mp4",
+      "frame_index": 7985,
+      "posted_at": "2026-12-10T15:08:30.310065+00:00"
     }
   ]
 }
