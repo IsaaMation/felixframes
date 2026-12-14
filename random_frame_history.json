@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T05:08:24.495152+00:00",
+  "updated_at": "2026-12-14T05:38:23.921229+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S01E07_Noah's Nightclub; Felix's Gold Score; Forever Rafter.mp4-NTSC.mp4::26867",
-      "season": 1,
-      "episode": 7,
-      "filename": "The Twisted Tales of Felix the Cat_S01E07_Noah's Nightclub; Felix's Gold Score; Forever Rafter.mp4-NTSC.mp4",
-      "frame_index": 26867,
-      "posted_at": "2026-12-09T00:38:34.798261+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S01E03_Step Right Up; Now Playing_ Felix; Jailhouse Shock.mp4-NTSC.mp4::23214",
       "season": 1,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S01E10_Love at First Slice; Space Case; Peg Leg Felix.mp4-NTSC.mp4",
       "frame_index": 25374,
       "posted_at": "2026-12-14T05:08:24.495140+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S02E02_Bet a Billion Bill; Background Details; Viva Lost Wages.mp4-NTSC.mp4::6414",
+      "season": 2,
+      "episode": 2,
+      "filename": "The Twisted Tales of Felix the Cat_S02E02_Bet a Billion Bill; Background Details; Viva Lost Wages.mp4-NTSC.mp4",
+      "frame_index": 6414,
+      "posted_at": "2026-12-14T05:38:23.921215+00:00"
     }
   ]
 }
