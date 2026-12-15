@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T11:38:26.877147+00:00",
+  "updated_at": "2026-12-15T12:08:41.285661+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S02E05_Black Magic Bag; The Maltese Milkshake; Attack of the Robot Rat.mp4-NTSC.mp4::22915",
-      "season": 2,
-      "episode": 5,
-      "filename": "The Twisted Tales of Felix the Cat_S02E05_Black Magic Bag; The Maltese Milkshake; Attack of the Robot Rat.mp4-NTSC.mp4",
-      "frame_index": 22915,
-      "posted_at": "2026-12-10T05:38:25.085140+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S02E05_Black Magic Bag; The Maltese Milkshake; Attack of the Robot Rat.mp4-NTSC.mp4::4319",
       "season": 2,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S01E10_Love at First Slice; Space Case; Peg Leg Felix.mp4-NTSC.mp4",
       "frame_index": 3925,
       "posted_at": "2026-12-15T11:38:26.877136+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S02E08_Comicalamities; Superfelix; Dueling Whiskers.mp4-NTSC.mp4::30077",
+      "season": 2,
+      "episode": 8,
+      "filename": "The Twisted Tales of Felix the Cat_S02E08_Comicalamities; Superfelix; Dueling Whiskers.mp4-NTSC.mp4",
+      "frame_index": 30077,
+      "posted_at": "2026-12-15T12:08:41.285649+00:00"
     }
   ]
 }
