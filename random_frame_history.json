@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T14:09:02.881284+00:00",
+  "updated_at": "2026-12-18T14:38:37.817570+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S01E03_Step Right Up; Now Playing_ Felix; Jailhouse Shock.mp4-NTSC.mp4::9747",
-      "season": 1,
-      "episode": 3,
-      "filename": "The Twisted Tales of Felix the Cat_S01E03_Step Right Up; Now Playing_ Felix; Jailhouse Shock.mp4-NTSC.mp4",
-      "frame_index": 9747,
-      "posted_at": "2026-12-13T07:38:39.477144+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S01E04_The Manhattan Triangle; The Petrified Cheese.mp4-NTSC.mp4::11595",
       "season": 1,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S02E06_The Extraterrestrial Robot; Battle of the Superbrains; Full Screen.mp4-NTSC.mp4",
       "frame_index": 19374,
       "posted_at": "2026-12-18T14:09:02.881270+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S01E07_Noah's Nightclub; Felix's Gold Score; Forever Rafter.mp4-NTSC.mp4::19341",
+      "season": 1,
+      "episode": 7,
+      "filename": "The Twisted Tales of Felix the Cat_S01E07_Noah's Nightclub; Felix's Gold Score; Forever Rafter.mp4-NTSC.mp4",
+      "frame_index": 19341,
+      "posted_at": "2026-12-18T14:38:37.817559+00:00"
     }
   ]
 }
