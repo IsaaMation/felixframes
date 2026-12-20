@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T02:38:29.244419+00:00",
+  "updated_at": "2026-12-20T03:08:28.794878+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S02E01_Surreal Estate; Phony Phelix; Five Minute Meatball.mp4-NTSC.mp4::17002",
-      "season": 2,
-      "episode": 1,
-      "filename": "The Twisted Tales of Felix the Cat_S02E01_Surreal Estate; Phony Phelix; Five Minute Meatball.mp4-NTSC.mp4",
-      "frame_index": 17002,
-      "posted_at": "2026-12-14T21:08:28.322152+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S01E12_Felix's Big Splash; Gross Ghost; The Underwater Kingdom.mp4-NTSC.mp4::15162",
       "season": 1,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S01E13_Wet Paint; News Blues; Copycat.mp4-NTSC.mp4",
       "frame_index": 31518,
       "posted_at": "2026-12-20T02:38:29.244404+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S02E02_Bet a Billion Bill; Background Details; Viva Lost Wages.mp4-NTSC.mp4::23704",
+      "season": 2,
+      "episode": 2,
+      "filename": "The Twisted Tales of Felix the Cat_S02E02_Bet a Billion Bill; Background Details; Viva Lost Wages.mp4-NTSC.mp4",
+      "frame_index": 23704,
+      "posted_at": "2026-12-20T03:08:28.794866+00:00"
     }
   ]
 }
