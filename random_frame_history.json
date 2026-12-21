@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T06:38:30.274234+00:00",
+  "updated_at": "2026-12-21T07:08:35.030627+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S01E03_Step Right Up; Now Playing_ Felix; Jailhouse Shock.mp4-NTSC.mp4::31848",
-      "season": 1,
-      "episode": 3,
-      "filename": "The Twisted Tales of Felix the Cat_S01E03_Step Right Up; Now Playing_ Felix; Jailhouse Shock.mp4-NTSC.mp4",
-      "frame_index": 31848,
-      "posted_at": "2026-12-16T01:08:25.574889+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S01E13_Wet Paint; News Blues; Copycat.mp4-NTSC.mp4::23739",
       "season": 1,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S02E03_The Punderground; Nightmare on Oak Street; Star Trash.mp4-NTSC.mp4",
       "frame_index": 800,
       "posted_at": "2026-12-21T06:38:30.274218+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S02E04_Fuzzy Bunny Show; The Milky Way.mp4-NTSC.mp4::8495",
+      "season": 2,
+      "episode": 4,
+      "filename": "The Twisted Tales of Felix the Cat_S02E04_Fuzzy Bunny Show; The Milky Way.mp4-NTSC.mp4",
+      "frame_index": 8495,
+      "posted_at": "2026-12-21T07:08:35.030615+00:00"
     }
   ]
 }
