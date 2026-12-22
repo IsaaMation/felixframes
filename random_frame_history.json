@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T12:08:46.476530+00:00",
+  "updated_at": "2026-12-22T12:38:30.206964+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S01E08_The Earth Heist; Attack of the Tacky.mp4-NTSC.mp4::32888",
-      "season": 1,
-      "episode": 8,
-      "filename": "The Twisted Tales of Felix the Cat_S01E08_The Earth Heist; Attack of the Tacky.mp4-NTSC.mp4",
-      "frame_index": 32888,
-      "posted_at": "2026-12-17T06:38:27.357219+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S02E03_The Punderground; Nightmare on Oak Street; Star Trash.mp4-NTSC.mp4::8135",
       "season": 2,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S01E07_Noah's Nightclub; Felix's Gold Score; Forever Rafter.mp4-NTSC.mp4",
       "frame_index": 25672,
       "posted_at": "2026-12-22T12:08:46.476515+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S01E10_Love at First Slice; Space Case; Peg Leg Felix.mp4-NTSC.mp4::18756",
+      "season": 1,
+      "episode": 10,
+      "filename": "The Twisted Tales of Felix the Cat_S01E10_Love at First Slice; Space Case; Peg Leg Felix.mp4-NTSC.mp4",
+      "frame_index": 18756,
+      "posted_at": "2026-12-22T12:38:30.206953+00:00"
     }
   ]
 }
