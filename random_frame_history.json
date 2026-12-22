@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T16:38:45.068862+00:00",
+  "updated_at": "2026-12-22T17:08:29.634716+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S02E02_Bet a Billion Bill; Background Details; Viva Lost Wages.mp4-NTSC.mp4::2367",
-      "season": 2,
-      "episode": 2,
-      "filename": "The Twisted Tales of Felix the Cat_S02E02_Bet a Billion Bill; Background Details; Viva Lost Wages.mp4-NTSC.mp4",
-      "frame_index": 2367,
-      "posted_at": "2026-12-17T11:08:31.135423+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S02E07_The Golden Whatnot; The Mountain of Evil; Auto Biography.mp4-NTSC.mp4::18891",
       "season": 2,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S01E09_Felix in Nightdrop Land; Shocking Story.mp4-NTSC.mp4",
       "frame_index": 32116,
       "posted_at": "2026-12-22T16:38:45.068846+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S01E13_Wet Paint; News Blues; Copycat.mp4-NTSC.mp4::23900",
+      "season": 1,
+      "episode": 13,
+      "filename": "The Twisted Tales of Felix the Cat_S01E13_Wet Paint; News Blues; Copycat.mp4-NTSC.mp4",
+      "frame_index": 23900,
+      "posted_at": "2026-12-22T17:08:29.634701+00:00"
     }
   ]
 }
