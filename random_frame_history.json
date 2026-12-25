@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T18:38:31.334920+00:00",
+  "updated_at": "2026-12-25T19:08:34.884649+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S01E03_Step Right Up; Now Playing_ Felix; Jailhouse Shock.mp4-NTSC.mp4::1567",
-      "season": 1,
-      "episode": 3,
-      "filename": "The Twisted Tales of Felix the Cat_S01E03_Step Right Up; Now Playing_ Felix; Jailhouse Shock.mp4-NTSC.mp4",
-      "frame_index": 1567,
-      "posted_at": "2026-12-20T14:08:36.892222+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S01E07_Noah's Nightclub; Felix's Gold Score; Forever Rafter.mp4-NTSC.mp4::32920",
       "season": 1,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S02E03_The Punderground; Nightmare on Oak Street; Star Trash.mp4-NTSC.mp4",
       "frame_index": 3146,
       "posted_at": "2026-12-25T18:38:31.334907+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S01E11_Shell Shock; The Big Hunt.mp4-NTSC.mp4::26869",
+      "season": 1,
+      "episode": 11,
+      "filename": "The Twisted Tales of Felix the Cat_S01E11_Shell Shock; The Big Hunt.mp4-NTSC.mp4",
+      "frame_index": 26869,
+      "posted_at": "2026-12-25T19:08:34.884633+00:00"
     }
   ]
 }
