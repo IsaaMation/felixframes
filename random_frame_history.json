@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:38:26.941027+00:00",
+  "updated_at": "2026-12-27T21:08:29.279810+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S02E06_The Extraterrestrial Robot; Battle of the Superbrains; Full Screen.mp4-NTSC.mp4::1760",
-      "season": 2,
-      "episode": 6,
-      "filename": "The Twisted Tales of Felix the Cat_S02E06_The Extraterrestrial Robot; Battle of the Superbrains; Full Screen.mp4-NTSC.mp4",
-      "frame_index": 1760,
-      "posted_at": "2026-12-22T16:08:50.630108+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S01E09_Felix in Nightdrop Land; Shocking Story.mp4-NTSC.mp4::32116",
       "season": 1,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S01E08_The Earth Heist; Attack of the Tacky.mp4-NTSC.mp4",
       "frame_index": 469,
       "posted_at": "2026-12-27T20:38:26.941014+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S02E02_Bet a Billion Bill; Background Details; Viva Lost Wages.mp4-NTSC.mp4::15645",
+      "season": 2,
+      "episode": 2,
+      "filename": "The Twisted Tales of Felix the Cat_S02E02_Bet a Billion Bill; Background Details; Viva Lost Wages.mp4-NTSC.mp4",
+      "frame_index": 15645,
+      "posted_at": "2026-12-27T21:08:29.279793+00:00"
     }
   ]
 }
