@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T15:38:33.063430+00:00",
+  "updated_at": "2026-12-29T16:08:27.977554+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S02E03_The Punderground; Nightmare on Oak Street; Star Trash.mp4-NTSC.mp4::2768",
-      "season": 2,
-      "episode": 3,
-      "filename": "The Twisted Tales of Felix the Cat_S02E03_The Punderground; Nightmare on Oak Street; Star Trash.mp4-NTSC.mp4",
-      "frame_index": 2768,
-      "posted_at": "2026-12-24T10:08:30.357999+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S01E01_Space Time Twister; Guardian Idiot; Don't String Me Along.mp4-NTSC.mp4::6861",
       "season": 1,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S02E02_Bet a Billion Bill; Background Details; Viva Lost Wages.mp4-NTSC.mp4",
       "frame_index": 19625,
       "posted_at": "2026-12-29T15:38:33.063416+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S02E07_The Golden Whatnot; The Mountain of Evil; Auto Biography.mp4-NTSC.mp4::17745",
+      "season": 2,
+      "episode": 7,
+      "filename": "The Twisted Tales of Felix the Cat_S02E07_The Golden Whatnot; The Mountain of Evil; Auto Biography.mp4-NTSC.mp4",
+      "frame_index": 17745,
+      "posted_at": "2026-12-29T16:08:27.977541+00:00"
     }
   ]
 }
