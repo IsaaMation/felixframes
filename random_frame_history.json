@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T23:38:32.689888+00:00",
+  "updated_at": "2026-12-29T00:08:31.611910+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S01E12_Felix's Big Splash; Gross Ghost; The Underwater Kingdom.mp4-NTSC.mp4::28986",
-      "season": 1,
-      "episode": 12,
-      "filename": "The Twisted Tales of Felix the Cat_S01E12_Felix's Big Splash; Gross Ghost; The Underwater Kingdom.mp4-NTSC.mp4",
-      "frame_index": 28986,
-      "posted_at": "2026-12-23T19:08:32.464102+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S01E07_Noah's Nightclub; Felix's Gold Score; Forever Rafter.mp4-NTSC.mp4::14446",
       "season": 1,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S02E03_The Punderground; Nightmare on Oak Street; Star Trash.mp4-NTSC.mp4",
       "frame_index": 2037,
       "posted_at": "2026-12-28T23:38:32.689874+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S01E08_The Earth Heist; Attack of the Tacky.mp4-NTSC.mp4::19878",
+      "season": 1,
+      "episode": 8,
+      "filename": "The Twisted Tales of Felix the Cat_S01E08_The Earth Heist; Attack of the Tacky.mp4-NTSC.mp4",
+      "frame_index": 19878,
+      "posted_at": "2026-12-29T00:08:31.611897+00:00"
     }
   ]
 }
