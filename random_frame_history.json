@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T00:08:43.646572+00:00",
+  "updated_at": "2026-12-30T00:38:46.241919+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S02E01_Surreal Estate; Phony Phelix; Five Minute Meatball.mp4-NTSC.mp4::28123",
-      "season": 2,
-      "episode": 1,
-      "filename": "The Twisted Tales of Felix the Cat_S02E01_Surreal Estate; Phony Phelix; Five Minute Meatball.mp4-NTSC.mp4",
-      "frame_index": 28123,
-      "posted_at": "2026-12-24T18:38:30.618448+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S01E10_Love at First Slice; Space Case; Peg Leg Felix.mp4-NTSC.mp4::28086",
       "season": 1,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S01E10_Love at First Slice; Space Case; Peg Leg Felix.mp4-NTSC.mp4",
       "frame_index": 9597,
       "posted_at": "2026-12-30T00:08:43.646556+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S01E08_The Earth Heist; Attack of the Tacky.mp4-NTSC.mp4::20421",
+      "season": 1,
+      "episode": 8,
+      "filename": "The Twisted Tales of Felix the Cat_S01E08_The Earth Heist; Attack of the Tacky.mp4-NTSC.mp4",
+      "frame_index": 20421,
+      "posted_at": "2026-12-30T00:38:46.241905+00:00"
     }
   ]
 }
