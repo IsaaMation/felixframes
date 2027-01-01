@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T01:38:29.526597+00:00",
+  "updated_at": "2027-01-01T02:08:28.396391+00:00",
   "recent": [
-    {
-      "key": "The Twisted Tales of Felix the Cat_S01E12_Felix's Big Splash; Gross Ghost; The Underwater Kingdom.mp4-NTSC.mp4::25003",
-      "season": 1,
-      "episode": 12,
-      "filename": "The Twisted Tales of Felix the Cat_S01E12_Felix's Big Splash; Gross Ghost; The Underwater Kingdom.mp4-NTSC.mp4",
-      "frame_index": 25003,
-      "posted_at": "2026-12-26T20:08:30.106903+00:00"
-    },
     {
       "key": "The Twisted Tales of Felix the Cat_S01E06_Order of the Black Cats; Felix in Calamityland; Felix Breaks the Bank.mp4-NTSC.mp4::10429",
       "season": 1,
@@ -2001,6 +1993,14 @@
       "filename": "The Twisted Tales of Felix the Cat_S01E06_Order of the Black Cats; Felix in Calamityland; Felix Breaks the Bank.mp4-NTSC.mp4",
       "frame_index": 11260,
       "posted_at": "2027-01-01T01:38:29.526584+00:00"
+    },
+    {
+      "key": "The Twisted Tales of Felix the Cat_S02E07_The Golden Whatnot; The Mountain of Evil; Auto Biography.mp4-NTSC.mp4::26693",
+      "season": 2,
+      "episode": 7,
+      "filename": "The Twisted Tales of Felix the Cat_S02E07_The Golden Whatnot; The Mountain of Evil; Auto Biography.mp4-NTSC.mp4",
+      "frame_index": 26693,
+      "posted_at": "2027-01-01T02:08:28.396376+00:00"
     }
   ]
 }
